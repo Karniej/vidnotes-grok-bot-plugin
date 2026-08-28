@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">VidNotes logo</title>
+  <desc id="desc">A play button inside a note card.</desc>
+  <rect width="128" height="128" rx="24" fill="#172554" />
+  <rect x="25" y="19" width="78" height="90" rx="10" fill="#2563EB" />
+  <path d="M51 42 84 64 51 86z" fill="#fff" />
+  <path d="M36 101h56" stroke="#BFDBFE" stroke-linecap="round" stroke-width="6" />
+</svg>

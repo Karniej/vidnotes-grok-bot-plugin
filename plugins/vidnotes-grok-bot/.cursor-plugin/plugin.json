@@ -1,0 +1,29 @@
+{
+  "name": "vidnotes-grok-bot",
+  "displayName": "VidNotes for Grok Bot",
+  "version": "0.1.0",
+  "description": "Use VidNotes from Cursor and Grok Bot to transcribe, summarize, study, compare, and organize video knowledge.",
+  "author": {
+    "name": "Silpho",
+    "email": "contact@silpho.com"
+  },
+  "homepage": "https://vidnotes.app",
+  "repository": "https://github.com/Karniej/vidnotes-grok-bot-plugin",
+  "license": "MIT",
+  "keywords": ["vidnotes", "video", "transcription", "summarization", "grok", "mcp"],
+  "logo": "assets/logo.svg",
+  "skills": ["skills/vidnotes-workflows"],
+  "mcpServers": "mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "VIDNOTES_API_KEY": {
+        "type": "string",
+        "title": "VidNotes API key",
+        "description": "Account-scoped VidNotes platform key. Keep it in Cursor's secure plugin configuration.",
+        "minLength": 1
+      }
+    },
+    "required": ["VIDNOTES_API_KEY"]
+  }
+}

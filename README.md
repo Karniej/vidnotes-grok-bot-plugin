@@ -1,34 +1,32 @@
-# Cursor plugin template
+# VidNotes Grok Bot plugin
 
-Build and publish Cursor Marketplace plugins from a single repo.
+A public, template-based Cursor plugin repository for the [VidNotes](https://vidnotes.app) hosted MCP server.
 
-Two starter plugins are included:
+The plugin lives at `plugins/vidnotes-grok-bot/`. It connects Cursor and Grok Bot to VidNotes over HTTPS and keeps the API key in the host product's secure variable configuration.
 
-- **starter-simple**: rules and skills only
-- **starter-advanced**: rules, skills, agents, commands, hooks, MCP, and scripts
+## Repository layout
 
-## Getting started
+- `.cursor-plugin/marketplace.json`: single-entry marketplace manifest.
+- `plugins/vidnotes-grok-bot/.cursor-plugin/plugin.json`: plugin manifest and variable schema.
+- `plugins/vidnotes-grok-bot/mcp.json`: hosted HTTPS MCP connector.
+- `plugins/vidnotes-grok-bot/skills/`: agent workflow guidance.
+- `plugins/vidnotes-grok-bot/README.md`: setup, capabilities, and privacy details.
+- `scripts/validate-template.mjs`: validation inherited from the official Cursor plugin template.
+- `scripts/validate-plugin.mjs`: package-specific validation.
 
-[Use this template](https://github.com/cursor/plugin-template/generate) to create a new repository, then customize:
+## Validate
 
-1. `.cursor-plugin/marketplace.json`: set marketplace `name`, `owner`, and `metadata`.
-2. `plugins/*/.cursor-plugin/plugin.json`: set `name` (lowercase kebab-case), `displayName`, `author`, `description`, `keywords`, `license`, and `version`.
-3. Replace placeholder rules, skills, agents, commands, hooks, scripts, and logos.
+```bash
+node scripts/validate-template.mjs
+node scripts/validate-plugin.mjs
+```
 
-To add more plugins, see `docs/add-a-plugin.md`.
+No credentials are required for validation. Marketplace review is manual. Until approval, use the repository as a custom connector or local plugin. This submission targets the Cursor marketplace, not cursor.directory.
 
-## Single plugin vs multi-plugin
+## Origin
 
-This template defaults to **multi-plugin** (multiple plugins in one repo).
+This repository started from the official [Cursor plugin template](https://github.com/cursor/plugin-template), commit `46216072ac5750f782f95bb325b4d12b7c3ae9c9`.
 
-For a **single plugin**, move your plugin folder contents to the repository root, keep one `.cursor-plugin/plugin.json`, and remove `.cursor-plugin/marketplace.json`.
+## License
 
-## Submission checklist
-
-- Each plugin has a valid `.cursor-plugin/plugin.json`.
-- Plugin names are unique, lowercase, and kebab-case.
-- `.cursor-plugin/marketplace.json` entries map to real plugin folders.
-- All frontmatter metadata is present in rule, skill, agent, and command files.
-- Logos are committed and referenced with relative paths.
-- `node scripts/validate-template.mjs` passes.
-- Repository link is ready for submission to the Cursor team (Slack or `kniparko@anysphere.com`).
+MIT. See [LICENSE](LICENSE).
